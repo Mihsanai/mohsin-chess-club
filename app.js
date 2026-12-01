@@ -1,6 +1,6 @@
 // Mohsin Chess Club — configure Supabase in the two constants below.
-const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
-const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
+const SUPABASE_URL = "https://xtuifdcncklpipmthted.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_EkuoKGKHzPmHj_cRdD0lew_zmqP4xn8";
 const hasSupabase = SUPABASE_URL.startsWith("https://") && !SUPABASE_URL.includes("YOUR_") && !SUPABASE_ANON_KEY.includes("YOUR_");
 const sb = hasSupabase && window.supabase ? window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY) : null;
 const $=s=>document.querySelector(s);
